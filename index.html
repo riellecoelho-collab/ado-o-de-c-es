@@ -1,0 +1,37 @@
+<<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuAdote - Encontre seu melhor amigo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AuAdote 🐾</h1>
+        <p>Transforme uma vida, adote um amor.</p>
+    </header>
+
+    <main class="container">
+        <section class="filtros">
+            <label for="filtroRaca">Filtrar por raça:</label>
+            <select id="filtroRaca" onchange="filtrarCaes()">
+                <option value="todos">Todas as raças</option>
+                <option value="Golden Retriever">Golden Retriever</option>
+                <option value="Vira-lata">Vira-lata (SRD)</option>
+                <option value="Poodle">Poodle</option>
+                <option value="Labrador">Labrador</option>
+            </select>
+        </section>
+
+        <div id="galeria" class="galeria-caes">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AuAdote - Projeto de Adoção Responsável</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
